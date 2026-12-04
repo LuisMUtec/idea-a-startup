@@ -48,7 +48,9 @@ idea. Funciona igual con cualquier paso suelto.
 
 ## Qué obtienes
 
-Un archivo `mi-startup.md` de una página que puedes llevar a tu equipo o a tu mentor. Incluye
+Un archivo `mi-startup.md` de una página que puedes llevar a tu equipo o a tu mentor. Además,
+`startup-canvas` dibuja tu Business Model Canvas en un archivo `canvas.html` que abres en el
+navegador y puedes imprimir o guardar como PDF. Incluye
 una sección obligatoria, "Lo que todavía no sabemos", y una bitácora para registrar lo que
 aprendes en cada entrevista.
 
