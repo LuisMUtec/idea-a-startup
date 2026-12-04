@@ -8,6 +8,11 @@ Startup: innovación y validación de modelos de negocio"**.
 Claude no te dice si tu idea es buena. Te hace las preguntas del taller, una por una, te pide
 ejemplos concretos y te ayuda a separar lo que sabes de lo que supones.
 
+## Diapositivas del taller
+
+[De una idea a una Startup](https://claude.ai/artifact/C4kbAD5QPw9VX3Jyst1r1t): las láminas de la
+charla, para verlas en el navegador.
+
 ## Qué incluye
 
 | Skill | Pregunta que responde |
@@ -69,3 +74,7 @@ lo que la gente hizo de lo que solo opinó, y a actualizar el documento.
 Running Lean (Ash Maurya), Lean Impact (Ann Mei Chang), Value Proposition Design y Business
 Model Generation (Osterwalder y otros), Testing Business Ideas (Bland y Osterwalder) y Lean
 Customer Development (Cindy Alvarez).
+
+## Autor
+
+Luis Maquera · [LinkedIn](https://www.linkedin.com/in/luis-maquera/)
